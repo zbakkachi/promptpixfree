@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Image Prompt Generator — AI Image Prompt Generator &amp; Image to Prompt</title>
+<meta name="description" content="Free image prompt generator: create detailed, copy-ready AI image prompts in seconds. Use our image to prompt generator free tool to turn any image idea into a professional prompt for Midjourney, FLUX, Stable Diffusion and more.">
+<link rel="canonical" href="https://promptpixfree.pages.dev/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Image Prompt Generator — AI Image Prompt Generator">
+<meta property="og:description" content="Create detailed, copy-ready AI image prompts free. Image prompt generator + image to prompt generator free, no sign-up.">
+<meta property="og:url" content="https://promptpixfree.pages.dev/">
+<meta property="og:site_name" content="PromptPix">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Image Prompt Generator">
+<meta name="twitter:description" content="Detailed AI image prompts in seconds. Free image prompt generator and image to prompt tool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"PromptPix — Free Image Prompt Generator","url":"https://promptpixfree.pages.dev/","applicationCategory":"DesignApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free image prompt generator and image to prompt generator free tool for creating detailed AI image prompts."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is an image prompt generator?","acceptedAnswer":{"@type":"Answer","text":"An image prompt generator turns a simple idea into a detailed text prompt that AI image tools like Midjourney, FLUX and Stable Diffusion understand, adding style, lighting, camera and mood details automatically."}},
+{"@type":"Question","name":"Is this image to prompt generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. This image to prompt generator is free to use with no sign-up. Upload a reference image, describe its subject, style, colors, lighting and composition, and copy the detailed prompt it builds."}},
+{"@type":"Question","name":"Which AI tools do these prompts work with?","acceptedAnswer":{"@type":"Answer","text":"The prompts work with Midjourney, FLUX, Stable Diffusion, DALL-E, Leonardo, Ideogram, Firefly and most other AI image generators."}},
+{"@type":"Question","name":"What is a negative prompt?","acceptedAnswer":{"@type":"Answer","text":"A negative prompt lists what you do not want in the image, such as blur, extra fingers or watermarks. Tools like Stable Diffusion and FLUX use it to avoid common AI image mistakes."}}
+]}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#070812;--bg2:#0d0e22;--card:rgba(255,255,255,.055);--card2:rgba(255,255,255,.09);--line:rgba(255,255,255,.13);--text:#f4f4fb;--muted:#a7a9c4;--a1:#8b5cf6;--a2:#ec4899;--a3:#22d3ee;--grad:linear-gradient(92deg,var(--a1),var(--a2) 55%,#f59e0b);--r:20px}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(900px 500px at 85% -5%,rgba(236,72,153,.28),transparent 60%),radial-gradient(800px 500px at 5% 0%,rgba(139,92,246,.32),transparent 60%),radial-gradient(700px 600px at 50% 110%,rgba(34,211,238,.16),transparent 60%),var(--bg);color:var(--text);line-height:1.65;min-height:100vh}
+a{color:var(--a3);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(7,8,18,.72);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.25rem;color:var(--text)}
+.logo-badge{width:38px;height:38px;border-radius:11px;background:var(--grad);display:grid;place-items:center;box-shadow:0 8px 24px rgba(236,72,153,.45)}
+.logo-badge svg{width:21px;height:21px;stroke:#fff}
+.nav nav{display:flex;gap:18px;font-size:.92rem;font-weight:600}
+.nav nav a{color:var(--muted)} .nav nav a:hover{color:#fff}
+@media(max-width:640px){.nav nav a:not(:last-child){display:none}}
+.hero{text-align:center;padding:64px 0 34px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 15px;font-size:.83rem;font-weight:600;color:var(--muted)}
+.pill svg{width:15px;height:15px;stroke:var(--a3)}
+h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(2.2rem,6.5vw,4rem);line-height:1.08;font-weight:700;margin:20px auto 14px;max-width:820px;letter-spacing:-.02em}
+h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:640px;margin:0 auto;font-size:1.06rem}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:14px;padding:14px 24px;font-size:.98rem;transition:.2s}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 12px 32px rgba(236,72,153,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(236,72,153,.55)}
+.btn-ghost{background:var(--card2);color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 18px;font-size:.86rem;color:var(--muted)}
+.stat b{color:#fff}
+section{padding:44px 0}
+h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.6rem,4vw,2.3rem);letter-spacing:-.01em;margin-bottom:10px}
+.sub{color:var(--muted);max-width:680px;margin-bottom:26px}
+.tool{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+@media(max-width:640px){.tool{padding:18px}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.field label{display:flex;align-items:center;gap:7px;font-weight:700;font-size:.88rem;margin-bottom:7px}
+.field label svg{width:16px;height:16px;stroke:var(--a2)}
+.field.full{grid-column:1/-1}
+input[type=text],textarea,select{width:100%;background:rgba(0,0,0,.32);border:1px solid var(--line);border-radius:13px;color:var(--text);font:inherit;padding:13px 14px;outline:none;transition:.2s}
+input[type=text]:focus,textarea:focus,select:focus{border-color:var(--a1);box-shadow:0 0 0 3px rgba(139,92,246,.3)}
+select option{background:#14142c}
+textarea{resize:vertical;min-height:64px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--muted);border-radius:999px;padding:8px 15px;font:inherit;font-size:.87rem;font-weight:600;cursor:pointer;transition:.18s}
+.chip:hover{color:#fff;border-color:var(--a1)}
+.chip.on{background:var(--grad);color:#fff;border-color:transparent}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.results{display:grid;gap:14px;margin-top:24px}
+.result{background:rgba(0,0,0,.34);border:1px solid var(--line);border-radius:16px;padding:18px;animation:pop .35s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.tag{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--a3)}
+.copy-btn{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:7px 13px;font:inherit;font-size:.83rem;font-weight:700;cursor:pointer;transition:.18s}
+.copy-btn svg{width:14px;height:14px}
+.copy-btn:hover{background:var(--a1);border-color:var(--a1)}
+.result p{color:#e6e7f5;font-size:.96rem;word-break:break-word}
+.result.neg{border-style:dashed}.result.neg .tag{color:#f59e0b}
+.upload{border:2px dashed var(--line);border-radius:16px;padding:26px;text-align:center;cursor:pointer;transition:.2s;background:rgba(0,0,0,.22)}
+.upload:hover{border-color:var(--a2)}
+.upload svg{width:38px;height:38px;stroke:var(--a2);margin-bottom:8px}
+.upload p{color:var(--muted);font-size:.92rem}
+.upload img{max-width:100%;max-height:300px;border-radius:12px;display:none;margin:0 auto}
+.live-out{background:rgba(0,0,0,.34);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:18px}
+.live-out p{color:#e6e7f5;min-height:3em}
+.ad-slot{border:1px dashed rgba(255,255,255,.22);border-radius:16px;padding:22px;text-align:center;color:var(--muted);font-size:.83rem;margin:8px 0;background:rgba(255,255,255,.03)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(236,72,153,.5)}
+.card .ic{width:46px;height:46px;border-radius:13px;background:var(--grad);display:grid;place-items:center;margin-bottom:14px}
+.card .ic svg{width:23px;height:23px;stroke:#fff}
+.card h3{font-size:1.05rem;margin-bottom:7px}
+.card p{color:var(--muted);font-size:.94rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:step}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);font-weight:800;margin-bottom:13px}
+.step h3{margin-bottom:6px}.step p{color:var(--muted);font-size:.94rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:17px 20px;margin-bottom:11px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--a2);font-weight:800}
+details[open ] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:9px;font-size:.95rem}
+.prose p{color:var(--muted);margin-bottom:14px;max-width:820px}
+.prose strong{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:.9rem;text-align:center}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:#171733;border:1px solid var(--a1);color:#fff;font-weight:700;border-radius:13px;padding:13px 22px;transition:.3s;z-index:99;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.toast.show{transform:translate(-50%,0)}
+</style>
+<meta name="google-site-verification" content="z_FyGQl3gngg609TuzwnwKOVjG7gnldKRxQHucv1Xs8" />
+<script src="https://quge5.com/88/tag.min.js" data-zone="328471" async data-cfasync="false"></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="logo-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"/></svg></span>PromptPix</a>
+<nav><a href="#generator">Prompt Generator</a><a href="#image-to-prompt">🖼️ Image to Prompt</a><a href="#how">How it works</a><a href="#faq">❓ FAQ</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>100% free · No sign-up · Copy-ready prompts</span>
+<h1>Free <span class="grad">Image Prompt Generator</span></h1>
+<p>Turn a simple idea into a detailed, professional AI image prompt in seconds. Our AI image prompt generator adds style, lighting, camera and mood — ready to paste into Midjourney, FLUX, Stable Diffusion and more.</p>
+<div class="hero-cta">
+<a class="btn btn-primary" href="#generator"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5L15 4z"/><path d="m14 6 4 4"/></svg>Generate a prompt</a>
+<a class="btn btn-ghost" href="#image-to-prompt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L6 21"/></svg>Image to prompt</a>
+</div>
+<div class="stats"><span class="stat"><b>4</b> prompt variations</span><span class="stat"><b>12+</b> art styles</span><span class="stat"><b>Free</b> forever</span><span class="stat"><b>0</b> sign-up</span></div>
+</div>
+
+<!-- MONETAG AD PLACEHOLDER: paste Monetag ad code here (leaderboard / banner). No ad code included yet. -->
+<div class="ad-slot" aria-hidden="true">Advertisement</div>
+
+<section id="generator">
+<h2>AI Image Prompt Generator</h2>
+<p class="sub">Describe your subject, pick a style, lighting, camera and mood — this image prompt generator builds four detailed variations plus a negative prompt, ready to copy.</p>
+<div class="tool">
+<div class="grid">
+<div class="field full"><label><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Subject — what is in the image?</label>
+<input type="text" id="subject" placeholder="e.g. a young Moroccan boy with curly hair in a colorful old medina market" value="a young Moroccan boy with curly hair in a colorful old medina market"></div>
+<div class="field full"><label><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1" fill="currentColor"/><circle cx="12" cy="7.5" r="1" fill="currentColor"/><circle cx="15.5" cy="10" r="1" fill="currentColor"/><path d="M12 21c4 0 5-1.6 5-3.5 0-1.2-1-2-2.4-2H12"/></svg>Art style</label>
+<div class="chips" id="styleChips"></div></div>
+<div class="field"><label><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Lighting</label>
+<select id="lighting"><option>golden hour sunlight</option><option>soft natural daylight</option><option>dramatic cinematic lighting</option><option>neon night glow</option><option>moody low-key lighting</option><option>bright studio lighting</option><option>warm sunset backlight</option><option>moonlight with soft blue tones</option></select></div>
+<div class="field"><label><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>Camera / shot</label>
+<select id="camera"><option>medium shot, eye-level</option><option>close-up portrait, shallow depth of field</option><option>wide establishing shot</option><option>low angle hero shot</option><option>over-the-shoulder shot</option><option>aerial drone view</option><option>macro detail shot</option></select></div>
+<div class="field"><label><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3.4 1-4.5 2.5C10.9 4 9.3 3 7.5 3A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7 7-7z"/></svg>Mood</label>
+<select id="mood"><option>warm and joyful</option><option>epic and dramatic</option><option>calm and peaceful</option><option>mysterious and magical</option><option>funny and playful</option><option>nostalgic and dreamy</option><option>dark and cinematic</option></select></div>
+<div class="field"><label><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg>Aspect ratio</label>
+<select id="ratio"><option value="--ar 9:16">9:16 vertical (Shorts / TikTok)</option><option value="--ar 16:9">16:9 wide (YouTube)</option><option value="--ar 1:1">1:1 square</option><option value="--ar 4:5">4:5 portrait</option><option value="--ar 3:2">3:2 photo</option></select></div>
+</div>
+<div class="actions">
+<button class="btn btn-primary" id="genBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"/></svg>Generate prompts</button>
+<button class="btn btn-ghost" id="copyAllBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy all</button>
+<button class="btn btn-ghost" id="dlBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg>Download .txt</button>
+</div>
+<div class="results" id="results"></div>
+</div>
+</section>
+
+<!-- MONETAG AD PLACEHOLDER: paste Monetag ad code here (in-article / native). No ad code included yet. -->
+<div class="ad-slot" aria-hidden="true">Advertisement</div>
+
+<section id="image-to-prompt">
+<h2>Image to Prompt Generator Free</h2>
+<p class="sub">Have a reference image you love? Upload it for preview, describe what you see, and this image to prompt generator builds a detailed prompt you can reuse in any AI image tool.</p>
+<div class="tool">
+<div class="upload" id="uploadBox" role="button" tabindex="0" aria-label="Upload a reference image">
+<img id="preview" alt="Your uploaded reference image preview">
+<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" id="uploadIcon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5M12 3v12"/></svg>
+<p id="uploadText"><strong>Click to upload a reference image</strong><br>Preview only — your image never leaves your browser.</p>
+<input type="file" id="fileInput" accept="image/*" hidden>
+</div>
+<div class="grid" style="margin-top:18px">
+<div class="field"><label>Subject</label><input type="text" class="i2p" id="iSubject" placeholder="e.g. an old fisherman holding a lantern by the sea"></div>
+<div class="field"><label>Style</label><input type="text" class="i2p" id="iStyle" placeholder="e.g. hand-drawn 2D watercolor anime"></div>
+<div class="field"><label>Colors</label><input type="text" class="i2p" id="iColors" placeholder="e.g. teal, warm orange and soft cream palette"></div>
+<div class="field"><label>Lighting</label><input type="text" class="i2p" id="iLighting" placeholder="e.g. soft golden hour light, long shadows"></div>
+<div class="field full"><label>Composition &amp; details</label><textarea class="i2p" id="iComp" placeholder="e.g. centered character, big expressive eyes, detailed background, shallow depth of field, ultra detailed"></textarea></div>
+</div>
+<div class="live-out">
+<div class="result-head"><span class="tag">Your image-to-prompt result</span>
+<button class="copy-btn" id="copyI2p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt</button></div>
+<p id="i2pOut">Start typing above and your detailed prompt will appear here…</p>
+</div>
+</div>
+</section>
+
+<section id="how">
+<h2>How to use this image prompt generator</h2>
+<p class="sub">Three steps from idea to a professional AI image.</p>
+<div class="steps">
+<div class="step"><h3>Describe your subject</h3><p>Write who or what is in the image. Specific details — age, clothes, place, action — give much better results than one or two words.</p></div>
+<div class="step"><h3>Pick style, light &amp; mood</h3><p>Choose an art style like anime or realistic, then lighting, camera angle and mood. The generator combines everything into four variations.</p></div>
+<div class="step"><h3>Copy &amp; generate</h3><p>Paste the prompt into Midjourney, FLUX, Stable Diffusion, Leonardo or your favorite AI image generator, and add the negative prompt where supported.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Why creators use an AI image prompt generator</h2>
+<div class="cards">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div><h3>Faster, better images</h3><p>Detailed prompts with lighting, camera and quality tags produce sharper, more consistent AI images than short one-line prompts.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2a7 7 0 0 1 7 7c0 2.4-1.2 4.2-2.6 5.6-.9.9-1.4 2.1-1.4 3.4H9c0-1.3-.5-2.5-1.4-3.4C6.2 13.2 5 11.4 5 9a7 7 0 0 1 7-7z"/><path d="M9 21h6"/></svg></div><h3>Ideas when you are stuck</h3><p>Four variations per idea — cinematic, detailed, minimal and dramatic — so you can test different directions in one click.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L6 21"/></svg></div><h3>Recreate any style</h3><p>The image to prompt tool helps you describe a reference image so you can recreate its style, colors and composition yourself.</p></div>
+</div>
+</section>
+
+<section class="prose">
+<h2>Image prompt generator tips for better AI art</h2>
+<p>A good <strong>image prompt</strong> has five parts: the <strong>subject</strong>, the <strong>style</strong>, the <strong>lighting</strong>, the <strong>camera</strong> and the <strong>mood</strong>. Our free <strong>AI image prompt generator</strong> builds all five for you, then adds quality keywords like “ultra detailed” and “sharp focus” that image models respond well to.</p>
+<p>For anime and cartoon characters, keep the same character description in every prompt — same hair, same clothes, same colors — so your character stays consistent across scenes. For realistic photos, mention the lens and depth of field, for example “85mm lens, shallow depth of field”.</p>
+<p>Use the <strong>negative prompt</strong> to avoid common mistakes: blurry faces, extra fingers, deformed hands, watermarks and text. And always pick the aspect ratio that matches where you will publish — 9:16 for Shorts and TikTok, 16:9 for YouTube, 1:1 for profile pictures.</p>
+</section>
+
+<section id="faq">
+<h2>Frequently asked questions</h2>
+<p class="sub">Everything about this free image prompt generator.</p>
+<details><summary>What is an image prompt generator?</summary><p>An image prompt generator turns a simple idea into a detailed text prompt that AI image tools like Midjourney, FLUX and Stable Diffusion understand, adding style, lighting, camera and mood details automatically.</p></details>
+<details><summary>Is this image to prompt generator free?</summary><p>Yes. This image to prompt generator is free to use with no sign-up. Upload a reference image for preview, describe its subject, style, colors, lighting and composition, and copy the detailed prompt it builds.</p></details>
+<details><summary>Which AI tools do these prompts work with?</summary><p>The prompts work with Midjourney, FLUX, Stable Diffusion, DALL-E, Leonardo, Ideogram, Firefly and most other AI image generators. The aspect-ratio tag (--ar) is Midjourney style; remove it for tools that use size settings instead.</p></details>
+<details><summary>What is a negative prompt?</summary><p>A negative prompt lists what you do not want in the image, such as blur, extra fingers or watermarks. Tools like Stable Diffusion and FLUX use it to avoid common AI image mistakes.</p></details>
+<details><summary>Does my uploaded image get sent anywhere?</summary><p>No. The image-to-prompt preview runs entirely in your browser. Your image is never uploaded to a server.</p></details>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p><strong>PromptPix</strong> — Free Image Prompt Generator &amp; Image to Prompt</p>
+<p style="margin-top:6px">Made for AI creators · Prompts work with Midjourney, FLUX, Stable Diffusion, Leonardo &amp; more</p>
+</div></footer>
+
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const styles=[
+["Anime","hand-drawn 2D anime style, clean line art, vibrant cel shading, expressive eyes"],
+["Realistic","photorealistic, 85mm lens, natural skin texture, sharp focus"],
+["3D Render","polished 3D render, Pixar-style, soft studio lighting, subsurface scattering"],
+["Watercolor","delicate watercolor painting, soft pastel colors, visible paper texture, wobbly hand-painted outlines"],
+["Cyberpunk","cyberpunk style, neon lights, futuristic city, rain reflections, high contrast"],
+["Cinematic","cinematic film still, anamorphic lens, film grain, dramatic color grading"],
+["Cartoon","colorful cartoon illustration, bold outlines, flat colors, playful shapes"],
+["Oil Painting","classical oil painting, rich brushstrokes, chiaroscuro lighting, museum quality"],
+["Pixel Art","detailed pixel art, retro game style, limited color palette"],
+["Comic Book","comic book art, halftone dots, bold ink outlines, dynamic action"],
+["Fantasy","epic fantasy illustration, magical glow, intricate details, painterly"],
+["Minimalist","minimalist flat illustration, lots of negative space, simple shapes, muted palette"]];
+let curStyle=styles[0];
+const chipsBox=$("styleChips");
+styles.forEach((s,i)=>{
+  const b=document.createElement("button");b.className="chip"+(i===0?" on":"");b.textContent=s[0];
+  b.onclick=()=>{curStyle=s;document.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));b.classList.add("on");};
+  chipsBox.appendChild(b);
+});
+let lastPrompts=[];
+function generate(){
+  const subject=$("subject").value.trim()||"a cute robot exploring a magical forest";
+  const light=$("lighting").value,cam=$("camera").value,mood=$("mood").value,ratio=$("ratio").value;
+  const st=curStyle[1];
+  lastPrompts=[
+    ["Cinematic",`${subject}, ${st}, ${light}, ${cam}, ${mood} atmosphere, ultra detailed, sharp focus, masterpiece quality ${ratio}`],
+    ["Highly detailed",`Highly detailed illustration of ${subject}, ${st}, intricate background details, ${light}, rich colors, ${mood} mood, trending on ArtStation, 8k ${ratio}`],
+    ["Clean & minimal",`${subject}, ${st}, simple clean composition, ${cam}, soft ${light}, ${mood} feeling, lots of breathing space, high quality ${ratio}`],
+    ["Dramatic",`Dramatic scene: ${subject}, ${st}, bold contrast, ${light}, dynamic ${cam}, intense ${mood} emotion, epic scale, ultra detailed ${ratio}`],
+    ["Negative prompt","blurry, low quality, deformed hands, extra fingers, distorted face, watermark, text, logo, noisy, oversaturated, duplicate, cropped, ugly, bad anatomy"]
+  ];
+  $("results").innerHTML=lastPrompts.map((p,i)=>`
+    <div class="result${i===4?" neg":""}" style="animation-delay:${i*0.07}s">
+      <div class="result-head"><span class="tag">${p[0]}</span>
+      <button class="copy-btn" data-i="${i}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy</button></div>
+      <p>${p[1].replace(/</g,"&lt;")}</p>
+    </div>`).join("");
+  document.querySelectorAll(".copy-btn[data-i]").forEach(b=>b.onclick=()=>copyText(lastPrompts[+b.dataset.i][1]));
+}
+function copyText(t){
+  const done=()=>{const toast=$("toast");toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),1600);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(()=>fallbackCopy(t,done));}
+  else fallbackCopy(t,done);
+}
+function fallbackCopy(t,done){
+  const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){}ta.remove();
+}
+$("genBtn").onclick=generate;
+$("copyAllBtn").onclick=()=>{if(!lastPrompts.length)generate();copyText(lastPrompts.map(p=>p[0]+": "+p[1]).join("\n\n"));};
+$("dlBtn").onclick=()=>{
+  if(!lastPrompts.length)generate();
+  const blob=new Blob([lastPrompts.map(p=>p[0]+":\n"+p[1]).join("\n\n")],{type:"text/plain"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="image-prompts.txt";a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+generate();
+
+/* Image to prompt manual builder */
+function buildI2p(){
+  const s=$("iSubject").value.trim(),st=$("iStyle").value.trim(),c=$("iColors").value.trim(),
+        l=$("iLighting").value.trim(),comp=$("iComp").value.trim();
+  const parts=[];
+  if(s)parts.push(s);
+  if(st)parts.push(st);
+  if(c)parts.push(c);
+  if(l)parts.push(l);
+  if(comp)parts.push(comp);
+  if(parts.length)parts.push("ultra detailed, sharp focus, high quality");
+  $("i2pOut").textContent=parts.length?parts.join(", "):"Start typing above and your detailed prompt will appear here…";
+}
+document.querySelectorAll(".i2p").forEach(el=>el.addEventListener("input",buildI2p));
+$("copyI2p").onclick=()=>copyText($("i2pOut").textContent);
+
+const uploadBox=$("uploadBox"),fileInput=$("fileInput");
+uploadBox.onclick=()=>fileInput.click();
+uploadBox.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fileInput.click();}};
+fileInput.onchange=()=>{
+  const f=fileInput.files[0];if(!f)return;
+  const img=$("preview");img.src=URL.createObjectURL(f);img.style.display="block";
+  $("uploadIcon").style.display="none";
+  $("uploadText").innerHTML="<strong>"+f.name.replace(/</g,"&lt;")+"</strong><br>Now describe it below — subject, style, colors, lighting, composition.";
+};
+</script>
+<footer style="text-align:center;padding:24px"><nav><a href="/image-to-prompt.html">🖼️ Image to Prompt</a> · <a href="/ai-image-prompt-examples.html">💡 Prompt Examples</a> · <a href="/midjourney-prompt-generator.html">Midjourney Prompt Generator</a> · <a href="/faq.html">❓ FAQ</a> · <a href="/about.html">ℹ️ About</a> · <a href="/privacy.html">🔒 Privacy Policy</a> · <a href="/terms.html">📄 Terms</a> · <a href="/contact.html">✉️ Contact</a></nav></footer></body>
+</html>
